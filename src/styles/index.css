@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    @apply min-h-dvh overflow-x-hidden bg-surface-bg font-sans text-ink;
+  }
+  /* Visible focus for keyboard users everywhere */
+  :focus-visible {
+    outline: 2px solid #18a999;
+    outline-offset: 2px;
+  }
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    opacity: 1;
+  }
+}
+
+/* Leaflet integration */
+.leaflet-container {
+  font-family: inherit;
+  background: #e8eeeb;
+  z-index: 0;
+}
+.leaflet-container :focus-visible {
+  outline: 2px solid #18a999;
+}
+.ps-marker {
+  background: transparent !important;
+  border: 0 !important;
+  filter: drop-shadow(0 2px 3px rgba(18, 60, 53, 0.35));
+}
+.ps-user-marker {
+  background: transparent !important;
+  border: 0 !important;
+}
+.ps-user-dot {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #2563eb;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.25);
+}
+.leaflet-control-zoom a {
+  width: 40px !important;
+  height: 40px !important;
+  line-height: 40px !important;
+}
+
+/* QR scanner video fills its box */
+#qr-reader video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* A4 QR sticker sheet */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    inset: 0;
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6mm;
+    justify-items: center;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .qr-sticker {
+    break-inside: avoid;
+    border-color: #123c35 !important;
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Demo placeholder photo 2">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123C35"/><stop offset="1" stop-color="#1C6B57"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M0 360 L800 300 L800 500 L0 500 Z" fill="#0b2621" opacity="0.35"/>
+  <g fill="#ffffff" opacity="0.85"><rect x="120" y="390" width="90" height="8" rx="4"/><rect x="300" y="380" width="90" height="8" rx="4"/><rect x="480" y="368" width="90" height="8" rx="4"/></g>
+  <circle cx="400" cy="190" r="70" fill="#ffffff" opacity="0.15"/>
+  <text x="400" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">P</text>
+  <text x="400" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="4">DEMO PHOTO 2</text>
+  <text x="400" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" opacity="0.85">Placeholder - not a real lane photo</text>
+</svg>
